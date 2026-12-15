@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||doubleclick.net^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||googlesyndication.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||googleadservices.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adservice.google.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ads.google.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adnxs.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||amazon-adsystem.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||criteo.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||criteo.net^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||taboola.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||outbrain.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||scorecardresearch.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||quantserve.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adsrvr.org^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 15,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||rubiconproject.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 16,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||pubmatic.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 17,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||openx.net^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 18,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||casalemedia.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 19,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adform.net^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 20,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||smartadserver.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 21,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||media.net^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 22,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||2mdn.net^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 23,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||moatads.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 24,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adsafeprotected.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 25,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||revcontent.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 26,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||mgid.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 27,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adroll.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 28,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||zedo.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 29,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||sharethrough.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 30,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||pos.baidu.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 31,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||cpro.baidustatic.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 32,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||cpro.baidu.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 33,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||eclick.baidu.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 34,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||tanx.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 35,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||atanx.alicdn.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 36,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||alimama.cn^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 37,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||gdt.qq.com^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 38,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||sax.sina.com.cn^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 39,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||sinaads.sina.com.cn^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  },
+  {
+    "id": 40,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||union.360.cn^",
+      "resourceTypes": ["script", "image", "stylesheet", "font", "media", "xmlhttprequest", "sub_frame", "ping", "websocket", "object", "other"]
+    }
+  }
+]

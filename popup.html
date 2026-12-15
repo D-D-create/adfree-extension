@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>清爽去广告</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img src="icons/icon48.png" width="40" height="40" alt="" />
+      <div>
+        <h1>清爽去广告</h1>
+        <p id="site" class="site">正在读取当前网站…</p>
+      </div>
+    </header>
+
+    <main>
+      <label class="switch-card" for="enabled">
+        <span>
+          <strong>启用去广告</strong>
+          <small>拦截广告请求并隐藏广告元素</small>
+        </span>
+        <span class="switch">
+          <input type="checkbox" id="enabled" checked />
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <button id="pick" class="primary" type="button">
+        <span aria-hidden="true">🎯</span> 选取广告元素
+      </button>
+      <p id="hint" class="hint">
+        回到网页：单击选单个元素；按住约半秒后拖动可框选多个。松手后记得在底部确认。
+      </p>
+
+      <section class="rules-card">
+        <div class="rules-head">
+          <h2>本网站已屏蔽</h2>
+          <span id="count" class="count">0</span>
+        </div>
+        <ul id="rules" class="rules"></ul>
+        <button id="clear" class="link-btn" type="button" hidden>
+          清除本网站规则
+        </button>
+      </section>
+    </main>
+
+    <footer class="footer">只在本地浏览器生效，不会上传任何数据。</footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

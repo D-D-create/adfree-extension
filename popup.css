@@ -1,0 +1,255 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  padding: 16px;
+  background: #f5f7fa;
+  color: #111827;
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.header img {
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+}
+
+h1 {
+  margin: 0 0 2px;
+  font-size: 17px;
+  letter-spacing: 0.3px;
+}
+
+.site {
+  max-width: 220px;
+  margin: 0;
+  overflow: hidden;
+  color: #6b7280;
+  font-size: 12px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.switch-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.switch-card strong {
+  display: block;
+  font-size: 14px;
+}
+
+.switch-card small {
+  display: block;
+  margin-top: 2px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 42px;
+  height: 24px;
+}
+
+.switch input {
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  background: #d1d5db;
+  border-radius: 999px;
+  transition: 0.2s;
+}
+
+.slider::before {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  content: "";
+  transition: 0.2s;
+}
+
+.switch input:checked + .slider {
+  background: #10b981;
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(18px);
+}
+
+.primary {
+  width: 100%;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, #10b981, #059669);
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary:hover {
+  filter: brightness(1.04);
+}
+
+.primary:disabled {
+  box-shadow: none;
+  cursor: not-allowed;
+  filter: none;
+  opacity: 0.5;
+}
+
+.hint {
+  margin: 8px 2px 14px;
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.rules-card {
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.rules-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+h2 {
+  margin: 0;
+  color: #374151;
+  font-size: 13px;
+}
+
+.count {
+  min-width: 22px;
+  padding: 1px 7px;
+  background: #ecfdf5;
+  border-radius: 999px;
+  color: #059669;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.rules {
+  max-height: 150px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.rules li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-top: 1px solid #f3f4f6;
+  color: #4b5563;
+  font-size: 12px;
+}
+
+.rules li:first-child {
+  border-top: none;
+}
+
+.rules .rule-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.rules .rule-label {
+  overflow: hidden;
+  color: #374151;
+  font-size: 12px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.rules .sel {
+  overflow: hidden;
+  color: #6b7280;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 11px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.rules button {
+  flex-shrink: 0;
+  padding: 3px 8px;
+  background: #fef2f2;
+  border: none;
+  border-radius: 6px;
+  color: #dc2626;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.rules li.empty {
+  display: block;
+  padding: 4px 0;
+  color: #9ca3af;
+  font-family: inherit;
+}
+
+.link-btn {
+  margin-top: 10px;
+  padding: 0;
+  background: none;
+  border: none;
+  color: #dc2626;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.footer {
+  margin-top: 12px;
+  color: #9ca3af;
+  font-size: 11px;
+  text-align: center;
+}
